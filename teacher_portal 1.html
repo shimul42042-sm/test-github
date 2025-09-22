@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>শিক্ষকদের কমিউনিটি — Teacher Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body{background:#f8fafc}
+    .nav-link{font-size:1.05rem}
+    .hero{background-image:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.2)), url('https://www.teachers.gov.bd/shared/banner/2025/February/26/174054589567be9f671afff.webp');
+          background-size:cover; background-position:center; color:white}
+    .card-title{font-weight:600}
+    footer{font-size:.9rem}
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">শিক্ষকের কমিউনিটি</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">হোম</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">কনটেন্ট</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">লাইফস্টাইল সার্ভিস</a></li>
+        <li class="nav-item"><a class="nav-link" href="#training">প্রশিক্ষণ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#notices">নোটিশ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero py-5">
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h1 class="display-5">শিক্ষকদের জন্য এক স্থান — দিকনির্দেশনা, নোটিশ ও অভিজ্ঞতা</h1>
+        <p class="lead">নতুন খবর, কোর্স, এবং কমিউনিটি আপডেট একসাথে।</p>
+        <a href="#features" class="btn btn-warning">বিস্তারিত দেখুন</a>
+      </div>
+      <div class="col-md-4 text-end d-none d-md-block">
+        <div class="border rounded p-3 bg-white text-dark">
+          <strong>সাইন ইন</strong>
+          <p class="mb-1 small">শিক্ষক হিসেবে লগ ইন করুন</p>
+          <a class="btn btn-sm btn-primary" href="#">লগ ইন</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+  <section id="features" class="mb-5">
+    <h3 class="mb-3">এই দিনে / হাইলাইট</h3>
+    <div id="cards" class="row g-4">
+      <!-- cards injected by JS -->
+    </div>
+  </section>
+
+  <section id="training" class="mb-5">
+    <h3 class="mb-3">আসন্ন প্রশিক্ষণ</h3>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">পেশাগত উন্নয়ন</h5>
+            <p class="card-text small">মৌলিক ক্লাসরুম ম্যানেজমেন্ট ও ডিজিটাল টুলস নিয়ে কোর্স।</p>
+            <a href="#" class="btn btn-sm btn-outline-primary">রেজিস্টার</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">টেক ব্যবহার</h5>
+            <p class="card-text small">অনলাইন লার্নিং ও অ্যাসেসমেন্ট টেকনিক্স।</p>
+            <a href="#" class="btn btn-sm btn-outline-primary">রেজিস্টার</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">সাইকোলজিকাল সাপোর্ট</h5>
+            <p class="card-text small">স্ট্রেস ম্যানেজমেন্ট ও শিক্ষার্থীর সহায়ক কৌশল।</p>
+            <a href="#" class="btn btn-sm btn-outline-primary">বিস্তারিত</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notices">
+    <h3 class="mb-3">সাম্প্রতিক নোটিশ</h3>
+    <ul class="list-group">
+      <li class="list-group-item">নোটিশ ১ — পরীক্ষার সময়সূচি প্রকাশিত হয়েছে</li>
+      <li class="list-group-item">নোটিশ ২ — শিক্ষক প্রশিক্ষণ রেজিস্ট্রেশন খোলা</li>
+      <li class="list-group-item">নোটিশ ৩ — নতুন পাঠ্যক্রম নির্দেশনা</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bg-dark text-white py-3">
+  <div class="container d-flex justify-content-between">
+    <div>© 2025 শিক্ষকদের কমিউনিটি</div>
+    <div class="small">designed with ❤</div>
+  </div>
+</footer>
+
+<script>
+  // Sample data - আপনি চাইলে এখানে সার্ভার থেকে data এনে নেবেন
+  const items = [
+    {title: 'এই দিনে', subtitle: 'লি কুয়ান ইউ', desc: 'লি কুয়ান ইউ সম্পর্কে ছোট বিবরণ...', img: 'https://www.teachers.gov.bd/shared/calendar_activity_image/2025/May/28/17484113166836a3b44057f.webp'},
+    {title: 'ক্যাম্পেইন', subtitle: 'শিক্ষা উদ্ভাবন', desc: 'শিক্ষকরা নতুন পদ্ধতি নিয়ে শিখছেন...', img: 'https://via.placeholder.com/400x250'},
+    {title: 'নোটিশ', subtitle: 'পরীক্ষা আপডেট', desc: 'পরীক্ষার সময়সূচি ও নির্দেশনা...', img: 'https://via.placeholder.com/400x250'},
+    {title: 'ইভেন্ট', subtitle: 'ওয়ার্কশপ', desc: 'সাপ্তাহিক অনলাইন ওয়ার্কশপ ঘোষণা...', img: 'https://via.placeholder.com/400x250'}
+  ];
+
+  const container = document.getElementById('cards');
+  items.forEach(it => {
+    const col = document.createElement('div');
+    col.className = 'col-md-6 col-lg-3';
+    col.innerHTML = `
+      <div class="card h-100">
+        <img src="${it.img}" class="card-img-top" alt="${it.title}">
+        <div class="card-body">
+          <h5 class="card-title">${it.title}</h5>
+          <h6 class="card-subtitle mb-2 text-muted small">${it.subtitle}</h6>
+          <p class="card-text small">${it.desc}</p>
+          <a href="#" class="stretched-link">বিস্তারিত</a>
+        </div>
+      </div>
+    `;
+    container.appendChild(col);
+  });
+</script>
+
+</body>
+</html>
